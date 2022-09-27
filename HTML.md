@@ -6,7 +6,7 @@ Link to [MDN HTML reference](https://developer.mozilla.org/en-US/docs/Web/HTML/R
 
 ## The Paragraph element
 
-The <p> element represents a paragraph. HTML paragraphs can be any structural grouping of related content, such as images or form fields.  
+The \<p> element represents a paragraph. HTML paragraphs can be any structural grouping of related content, such as images or form fields.  
 Paragraphs are [block-level elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Block-level_elements), and notably will automatically close if another block-level element is parsed before the closing </p> tag.
 
 ```html
@@ -15,7 +15,7 @@ Paragraphs are [block-level elements](https://developer.mozilla.org/en-US/docs/W
 
 ## Heading elements
 
-The <h1> to <h6> elements represent six levels of section headings. <h1> is the highest section level and <h6> is the lowest.
+The \<h1> to \<h6> elements represent six levels of section headings. \<h1> is the highest section level and \<h6> is the lowest.
 
 ```html
 <h1>Heading level 1</h1>
